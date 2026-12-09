@@ -21,3 +21,29 @@
 
 /* V12: preserve full article photography on all viewports */
 .guide-cover{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;border-radius:14px;}
+
+/* SWM — Balanced: neutral surfaces, restrained institutional blue */
+:root{--cream:#f7f5f1;--ink:#283442;--slate:#344a63;--neutral:#e8ebef;--line:#dce1e7}
+body{background:#fff}
+header.dark{background:#fff;color:var(--blue);box-shadow:0 1px 0 var(--line)}
+header .top{background:var(--blue-deep);color:#fff;border-bottom:0}
+header .navlinks>a:not(.gold):hover{color:#886025}
+header .gold{background:var(--blue);color:#fff!important}
+header .menu{color:var(--blue);border-color:var(--line)}
+.hero.dark{background-color:var(--slate);background-image:linear-gradient(90deg,#344a63 0%,#344a63f5 25%,#344a6399 47%,transparent 72%),url('../images/hero/home.webp')}
+.hero .cred-card{background:rgba(31,43,57,.78)}
+.hero .outline{color:#fff;border-color:#e7d3ad}
+section.dark:not(.hero){background:var(--cream);color:var(--ink)}
+section.dark:not(.hero) .eyebrow{color:#886025}
+section.dark:not(.hero) .accent{color:#795522}
+section.dark:not(.hero) .outline{color:var(--blue);border-color:var(--blue)}
+.service,.article,.faq details,.contact-info{background:#fff;border-color:var(--line)}
+.symbol{background:#eef1f5;color:var(--blue)}
+.tag{background:#e8edf4;color:var(--blue-deep)}
+.solution-detail{background:var(--cream)}
+.solution-hero nav{color:#795522}
+.contact-wa,aside.dark{background:#eef1f5;color:var(--ink)}
+.contact-wa .gold,aside.dark .gold{background:var(--blue);color:#fff!important}
+footer.dark{background:var(--blue-deep);color:#fff}
+@media(min-width:768px) and (max-width:991px){.hero.dark{background-image:linear-gradient(90deg,#344a63 0%,#344a63f5 30%,#344a6380 65%,transparent),url('../images/hero/home.webp')}}
+@media(max-width:767px){.hero.dark{background-image:none}.hero-visual{background-image:linear-gradient(to bottom,#344a63 0%,rgba(52,74,99,.75) 7%,transparent 29%),url('../images/hero/home.webp')}}
